@@ -58,6 +58,19 @@ CI/CD | GitHub Actions | Automated testing and deployment to ensure code quality
 Deployment / VPS | Google Cloud Platform (GCP) | Full control over deployments and available resources, easier scaling and multiplayer management
 CDN / Bucket | S3 Storage / CDN | Hosting static assets (frontend build, textures, sounds) with CDN to reduce latency and improve multiplayer performance
 
+## 9. Roadmap et questions ouvertes
+
+| Phase       | Semaines | Objectif                                                   |
+| ----------- | -------- | ---------------------------------------------------------- |
+| CDC + Setup | S1-S2    | CDC validé,repos prêt, Game design                         |
+| Testing     | S3-S4    | Flipper minimalist - MQTT / Websocket - Setup simu IoT     |
+| Design      | S5-S6    | Setup Endpoint, Création des premier assets, UI backscreen |
+| Integration | S7-S8    | Config DMD - Integration layout fliper - Setup IoT         |
+| Integration | S9-S10   | Physics Flipper - Continuité IoT - test perf backend       |
+| Integration | S11-S12  | Mech VS Fighting (combo, buff, malus,ect.), - Multiplayer  |
+| Integration | S12-S14  | Thème cyberpunk, effets néons/particules, TTP optimisé     |
+| Integration | S15-S16  | DMD virtuelle, Gameplay Desktop / mobile, IA(taunt)        |
+| Release     | S17-S18  | Intégration finale, Polish, Debug, tag `v1.0.0`            |
 
 <h3>Open Questions</h3>
 <ul>

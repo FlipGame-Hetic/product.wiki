@@ -36,6 +36,7 @@
 </ul>
 <hr>
 <h2>5. UML Diagrams</h2>
+<p>Check UML folder on wiki</p>
 <hr>
 <h2>6. Tech Stack</h2>
 
